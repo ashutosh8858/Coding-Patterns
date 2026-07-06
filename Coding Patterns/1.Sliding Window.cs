@@ -36,6 +36,16 @@ namespace Coding_Patterns
             }
 
             return maxSum;
+
+            //Trace the Algorithm Step - by - Step
+            //Let's trace how the code works with arr = [2, 1, 5, 1, 3, 2] and k = 3:
+            //Initial Window (first 3 elements): [2, 1, 5]. Sum = 2 + 1 + 5 = 8. maxSum = 8.
+            //Slide 1 (add 1, remove 2): Window becomes [1, 5, 1]. Sum = 8 + 1 - 2 = 7. maxSum = Max(8, 7) = 8.
+            //Slide 2 (add 3, remove 1): Window becomes [5, 1, 3]. Sum = 7 + 3 - 1 = 9. maxSum = Max(8, 9) = 9.
+            //Slide 3 (add 2, remove 5): Window becomes [1, 3, 2]. Sum = 9 + 2 - 5 = 6. maxSum = Max(9, 6) = 9.
+                
+            //Analyze Algorithm ComplexityTime Complexity: O(N) — You only pass through the array exactly once, making it incredibly fast for large datasets.
+            //Space Complexity: O(1) — No extra memory allocations or structures are required; the tracking variables use constant memory space.
         }
     }
 }
