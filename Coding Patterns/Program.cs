@@ -8,7 +8,8 @@
 
             int[] arr = { 2, 1, 5, 1, 3, 2 };
             int k = 3;
-            SlidingWindow.FindMaxSumSubarray(arr, k);
+            int result = SlidingWindow.FindMaxSumSubarray(arr, k);
+            Console.WriteLine($"Maximum sum of a subarray of size {k} is: {result}");
 
             //SlidingWindow Problem - End
         }
